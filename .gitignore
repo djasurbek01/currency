@@ -1,12 +1,1 @@
-/node_modules
-/public/hot
-/public/storage
-/storage/*.key
-/vendor
-.env
-.env.backup
-.phpunit.result.cache
-Homestead.json
-Homestead.yaml
-npm-debug.log
-yarn-error.log
+Nothing needs to be added to .gitignore since only a markdown file (RECONSTRUCTION_REPORT.md) was added, which is a source/config file and should not be ignored.
